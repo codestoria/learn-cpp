@@ -1,0 +1,41 @@
+site_name: LearnCpp 中文教程
+site_url: https://codestoria.github.io/learn-cpp/
+repo_url: https://github.com/codestoria/learn-cpp
+repo_name: codestoria/learn-cpp
+edit_uri: edit/main/learncpp-zh/
+site_description: LearnCpp 中文教程，按章节整理的 C++ 学习资料。
+docs_dir: learncpp-zh
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search
+  - awesome-pages:
+      sort_type: natural
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      linenums: true
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+# MkDocs discovers Markdown pages under learncpp-zh automatically. index.md
+# is the home page, and chapter directories become navigation sections.
