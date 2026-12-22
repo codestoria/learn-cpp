@@ -4,7 +4,7 @@ title: LearnCpp 中文教程
 
 # LearnCpp 中文教程
 
-系统、循序渐进地学习现代 C++。本项目以 [LearnCpp](https://www.learncpp.com/) 为主要内容来源：部分课程直接翻译原文，部分课程综合参考相关原文后归纳整理、改写和补充。欢迎结合 [LearnCpp 英文原文](https://www.learncpp.com/) 对照阅读。本项目由社区独立维护，并非 LearnCpp 官方中文版本。
+系统、循序渐进地学习现代 C++。
 
 [开始第 0 章](00-introduction-getting-started/0.1-introduction-to-these-tutorials.md){ .md-button .md-button--primary }
 [浏览全部章节](#course-nav){ .md-button }
